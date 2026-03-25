@@ -1,0 +1,117 @@
+From: ops@metroplumbingllc.com
+To: endorsements@gwpolicycenter.internal
+CC: agent.thomas@alliedcommercial.com
+Date: Wed, 19 Mar 2025 08:55:41 -0500
+Subject: MID-TERM ENDORSEMENT REQUEST - Add Vehicle + Driver - Policy CA-2024-11203
+Message-ID: <20250319085541.END-CA-2025-0182@metroplumbingllc.com>
+Priority: Urgent
+
+-------------------------------------------------------------------
+From: Robert Okafor, Operations Manager
+Metro Plumbing & HVAC LLC
+3200 NW 79th Street, Miami FL 33147
+Tel: (305) 694-7700 | Direct: (305) 694-7722
+-------------------------------------------------------------------
+
+To Whom It May Concern,
+
+We need to add a new vehicle and driver to our commercial auto policy
+effective immediately. We have a new contract starting Monday and the
+vehicle needs to be insured before the driver can operate it.
+
+Policy Number: CA-2024-11203
+Named Insured:  Metro Plumbing & HVAC LLC
+Requested Effective Date: 21 Mar 2025 (URGENT -- contract start)
+
+========================================================
+ENDORSEMENT REQUEST 1 OF 2 -- ADD VEHICLE
+========================================================
+
+VEHICLE TO ADD:
+  Year:            2024
+  Make:            Ram
+  Model:           ProMaster City Cargo Van
+  Trim:            Tradesman SWB
+  VIN:             ZFBHRFAB4R7A00123
+  GVWR:            5,712 lbs (Class 2B)
+  Use:             Commercial Service (plumbing/HVAC tools + equipment)
+  Annual Miles:    28,000 (est.)
+  Garaging Address:3200 NW 79th Street, Miami FL 33147
+  Garaging Zip:    33147
+  Ownership:       Leased
+  Leased From:     Ram Commercial Fleet Leasing
+  Lessor Address:  PO Box 21141, Auburn Hills MI 48321
+  Additional Insured Required: Yes (Ram Commercial Fleet Leasing)
+  Loan/Lease Payoff Coverage:  Yes -- please add
+
+EQUIPMENT IN VEHICLE:
+  Tools and Equipment Value: approx. $18,000
+  Note: Do we need an Inland Marine floater? Please advise.
+
+REQUESTED COVERAGE (new vehicle):
+  Commercial Auto Liability (CSL):  $1,000,000 (match existing fleet)
+  Comprehensive:                    ACV / $1,000 deductible
+  Collision:                        ACV / $2,500 deductible
+  Uninsured/Underinsured Motorist:  $1,000,000 (match existing fleet)
+  Hired Auto:                       Already on policy
+  Non-Owned Auto:                   Already on policy
+  Loan/Lease Payoff:                Yes
+
+========================================================
+ENDORSEMENT REQUEST 2 OF 2 -- ADD DRIVER
+========================================================
+
+DRIVER TO ADD:
+  Full Name:       Darius Williams
+  Date of Birth:   22 Jun 1990
+  Age:             34
+  Social Security: ***-**-4421 (last 4)
+  License Number:  W220-220-90-062-0
+  License State:   FL
+  License Class:   Regular (Class E) -- no CDL required for Class 2B
+  Years Licensed:  16
+  Employment Date: 17 Mar 2025
+  Position:        Senior Plumber / Service Technician
+  MVR Status:      1 minor violation (speeding 10 over -- Jan 2023)
+  Prior Accidents: None in 5 years
+
+DRIVER ASSIGNMENT:
+  Primary Vehicle: 2024 Ram ProMaster City (being added)
+  Secondary:       May operate any fleet vehicle
+
+DRIVER'S LICENSE (copy attached)
+CURRENT PROOF OF EMPLOYMENT (attached)
+
+========================================================
+BILLING
+========================================================
+
+Billing Method:   Direct Bill -- Company Account
+Payment:          ACH from existing account on file
+Pro-Rata Premium: Please calculate and advise
+Policy Expiry:    01 Feb 2026 (approx 10.5 months remaining)
+
+EXISTING FLEET FOR REFERENCE:
+  - 2021 Ford Transit 250 (VIN: 1FTBW2XM1MKA11111)
+  - 2020 Ford Transit 350 (VIN: 1FTBW3XM0LKA22222)
+  - 2022 Ram ProMaster 2500 (VIN: 3C6TRVDG5NE333333)
+
+CURRENT LISTED DRIVERS:
+  - James Torres (age 44, 1 minor violation)
+  - Maria Santos (age 29, clean)
+
+ATTACHMENTS:
+  - DL_Darius_Williams_FL.pdf
+  - MVR_Darius_Williams_20250318.pdf
+  - ProofOfEmployment_DWilliams_MetroPlumbing.pdf
+  - VehicleRegistration_2024Ram_ZFBHRFAB4R7A00123.pdf
+  - LeasingAgreement_RamCommercialFleet.pdf
+
+Please confirm receipt and process urgently. Our new contract
+supervisor will be doing a certificate of insurance check on
+Monday morning.
+
+Thank you,
+Robert Okafor
+Operations Manager
+Metro Plumbing & HVAC LLC

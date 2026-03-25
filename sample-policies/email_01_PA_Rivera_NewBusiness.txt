@@ -1,0 +1,156 @@
+From: agent.martinez@suncoastinsurance.com
+To: newbusiness@gwpolicycenter.internal
+CC: underwriting@gwpolicycenter.internal
+Date: Mon, 17 Mar 2025 09:14:22 -0500
+Subject: NEW SUBMISSION - Personal Auto - Rivera Family - Effective 01 Apr 2025
+Message-ID: <20250317091422.NB-PA-2025-0391@suncoastinsurance.com>
+Priority: Normal
+
+-------------------------------------------------------------------
+SUNCOAST INSURANCE AGENCY
+Agent: Carlos Martinez | License FL-P082341
+Phone: (305) 441-8821 | Fax: (305) 441-8822
+Email: agent.martinez@suncoastinsurance.com
+-------------------------------------------------------------------
+
+Dear PolicyCenter New Business Team,
+
+Please find below a new Personal Auto submission for the Rivera family.
+All MVRs are clean and attached. Please process for effective date
+01 April 2025.
+
+========================================================
+NEW BUSINESS SUBMISSION -- PERSONAL AUTO
+Submission Reference: SUB-2025-NB-PA-0391
+========================================================
+
+NAMED INSURED
+  Full Name:       Elena Rivera
+  Date of Birth:   14 Sep 1982
+  SSN (last 4):    7734
+  Gender:          Female
+  Marital Status:  Married
+  Occupation:      Registered Nurse
+  Email:           e.rivera@email.com
+  Mobile:          (786) 304-9921
+
+MAILING ADDRESS
+  Street:          4421 SW 87th Avenue
+  City / State:    Miami, FL 33165
+  County:          Miami-Dade
+  Country:         USA
+
+POLICY DETAILS
+  Product:         Personal Auto (PALine)
+  Effective Date:  01 Apr 2025
+  Expiration Date: 01 Apr 2026
+  Payment Plan:    Monthly EFT
+  Prior Carrier:   State Farm
+  Prior Policy #:  SF-FL-2024-884421
+  Continuous Ins:  Yes -- 7 years continuous coverage
+  Prior Prem:      $1,620/yr
+
+DRIVERS
+  Driver 1:
+    Name:          Elena Rivera
+    Date of Birth: 14 Sep 1982
+    Relationship:  Named Insured
+    License #:     R220-491-82-140-0
+    License State: FL
+    Years Licensed:22
+    MVR Status:    Clean (0 violations, 0 accidents -- 5yr)
+    Marital:       Married
+    Occupation:    Registered Nurse
+    Good Driver:   Yes
+
+  Driver 2:
+    Name:          Miguel Rivera
+    Date of Birth: 08 Jan 1980
+    Relationship:  Spouse
+    License #:     R220-810-80-089-0
+    License State: FL
+    Years Licensed:24
+    MVR Status:    Clean (0 violations, 0 accidents -- 5yr)
+    Marital:       Married
+    Occupation:    Civil Engineer
+    Good Driver:   Yes
+
+VEHICLES
+  Vehicle 1:
+    Year:          2021
+    Make:          Toyota
+    Model:         Camry LE
+    Trim:          LE 4dr Sedan
+    VIN:           4T1B11HK6MU012345
+    Use:           Commute (18 miles one-way)
+    Annual Miles:  14,500
+    Garaging Zip:  33165
+    Ownership:     Financed (Bank of America -- lienholder)
+    Lienholder:    Bank of America, PO Box 105576, Atlanta GA 30348
+    Anti-Theft:    Factory alarm + immobiliser
+    Safety Equip:  Airbags (6), ABS, Electronic stability
+    Primary Driver:Elena Rivera
+
+  Vehicle 2:
+    Year:          2019
+    Make:          Honda
+    Model:         CR-V EX
+    Trim:          EX AWD
+    VIN:           2HKRW2H50KH512345
+    Use:           Pleasure / Errands
+    Annual Miles:  8,200
+    Garaging Zip:  33165
+    Ownership:     Owned outright
+    Anti-Theft:    Factory alarm
+    Safety Equip:  Airbags (6), ABS, Electronic stability
+    Primary Driver:Miguel Rivera
+
+REQUESTED COVERAGES
+  Vehicle 1 (2021 Toyota Camry):
+    Bodily Injury Liability:     $250,000 / $500,000
+    Property Damage Liability:   $100,000
+    Uninsured Motorist BI:       $250,000 / $500,000 (Stacked)
+    Uninsured Motorist PD:       $10,000 / $200 deductible
+    Personal Injury Protection:  $10,000 (FL mandatory)
+    Medical Payments:            $5,000
+    Comprehensive:               ACV / $500 deductible
+    Collision:                   ACV / $500 deductible
+    Rental Reimbursement:        $40/day / $1,200 max
+    Roadside Assistance:         Yes
+
+  Vehicle 2 (2019 Honda CR-V):
+    Bodily Injury Liability:     $250,000 / $500,000
+    Property Damage Liability:   $100,000
+    Uninsured Motorist BI:       $250,000 / $500,000 (Stacked)
+    Personal Injury Protection:  $10,000 (FL mandatory)
+    Medical Payments:            $5,000
+    Comprehensive:               ACV / $500 deductible
+    Collision:                   ACV / $1,000 deductible
+    Rental Reimbursement:        $30/day / $900 max
+
+DISCOUNTS APPLICABLE
+  - Multi-vehicle discount
+  - Good driver discount (both drivers)
+  - Continuous insurance discount (7 years)
+  - Professional occupation discount (RN)
+  - EFT payment discount
+
+PRODUCER INFORMATION
+  Agency Name:    Suncoast Insurance Agency
+  Agency Code:    SC-FL-0482
+  Agent Name:     Carlos Martinez
+  Agent License:  FL-P082341
+  Agent Phone:    (305) 441-8821
+  Commission:     12%
+
+ATTACHMENTS
+  - MVR_Elena_Rivera_20250315.pdf
+  - MVR_Miguel_Rivera_20250315.pdf
+  - PriorPolicy_StateFarm_SF-FL-2024-884421.pdf
+  - ContinuousInsProof_Rivera.pdf
+
+Please confirm receipt and provide quote number.
+
+Best regards,
+Carlos Martinez
+Suncoast Insurance Agency

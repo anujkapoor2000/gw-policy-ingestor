@@ -1,0 +1,151 @@
+From: cfo@buildright-construction.com
+To: newbusiness@gwpolicycenter.internal
+CC: wc.submissions@commerciallines-broker.com
+Date: Fri, 21 Mar 2025 11:08:35 -0500
+Subject: Workers Compensation New Submission - BuildRight Construction Inc - Effective 01 Apr 2025
+Message-ID: <20250321110835.WC-NB-2025-0088@buildright-construction.com>
+Priority: Normal
+
+-------------------------------------------------------------------
+BuildRight Construction Inc.
+CFO: Sandra Okonkwo, CPA
+2800 NW 107th Avenue, Suite 300, Doral FL 33172
+Tel: (786) 888-4400 | Direct: (786) 888-4401
+Email: cfo@buildright-construction.com
+FEIN: 47-3821104
+-------------------------------------------------------------------
+
+Broker: CommercialLines Broker LLC
+Broker Contact: Derek Walsh | dwalsh@commerciallines-broker.com
+Broker License: FL-L088821
+
+Dear New Business Team,
+
+Please process the attached Workers Compensation submission for
+BuildRight Construction Inc., effective 01 April 2025.
+
+This is a move from Employers Holdings Inc. -- current WC premium
+was $148,000. Our experience modifier is 0.88 (favourable).
+Loss runs for 5 years attached.
+
+========================================================
+NEW BUSINESS -- WORKERS COMPENSATION
+Submission Reference: SUB-2025-NB-WC-0088
+State(s) of Operation: FL (Primary), GA (Secondary)
+========================================================
+
+EMPLOYER INFORMATION
+  Legal Business Name:    BuildRight Construction Inc.
+  DBA:                    BuildRight
+  FEIN:                   47-3821104
+  Entity Type:            Corporation (C-Corp)
+  State of Incorporation: Florida
+  Date Established:       15 Mar 2011
+  Years in Business:      14 years
+  NAICS Code:             236220 (Commercial and Institutional Building Construction)
+  SIC Code:               1542
+  Phone:                  (786) 888-4400
+
+PRINCIPAL ADDRESS
+  Street:          2800 NW 107th Avenue, Suite 300
+  City / State:    Doral, FL 33172
+  County:          Miami-Dade
+
+ADDITIONAL LOCATIONS
+  Location 2:      8200 NW 25th Street, Doral FL 33122 (Yard / Equipment storage)
+  Location 3:      450 Airport Road, Savannah GA 31408 (GA operations office)
+
+EXPERIENCE MODIFIER
+  Current Mod:     0.88 (below 1.00 -- favourable loss experience)
+  NCCI Mod:        0.88 effective 01 Jan 2025
+  Unit Stat Filing: NCCI FL-2025-BR-0391
+  Mod Letter:      Attached
+
+PAYROLL BY CLASSIFICATION
+
+  FL Classifications:
+  +-------------------------------------------------------+----------+----------+
+  | Class Code | Description                    | #Workers | Payroll  |
+  +-------------------------------------------------------+----------+----------+
+  | 5403       | Carpentry -- construction      |    28    | $1,540,000|
+  | 5645       | Carpentry -- dwellings (not 5403)|  12    | $660,000 |
+  | 5606       | Contractor -- executive supervisors| 8   | $640,000 |
+  | 8742       | Salesperson -- outside          |    4    | $280,000 |
+  | 8810       | Clerical office                 |    6    | $270,000 |
+  +-------------------------------------------------------+----------+----------+
+  | FL TOTAL                                    |   58    | $3,390,000|
+  +-------------------------------------------------------+----------+----------+
+
+  GA Classifications:
+  +-------------------------------------------------------+----------+----------+
+  | Class Code | Description                    | #Workers | Payroll  |
+  +-------------------------------------------------------+----------+----------+
+  | 5403       | Carpentry -- construction      |    8     | $440,000 |
+  | 5606       | Contractor -- supervisors      |    2     | $160,000 |
+  +-------------------------------------------------------+----------+----------+
+  | GA TOTAL                                    |   10    | $600,000 |
+  +-------------------------------------------------------+----------+----------+
+
+  TOTAL EMPLOYEES: 68
+  TOTAL PAYROLL:   $3,990,000
+
+OFFICERS / OWNERS TO INCLUDE OR EXCLUDE
+  Sandra Okonkwo (CFO / Owner 22%):           INCLUDE
+  Marcus BuildRight Jr. (CEO / Owner 51%):    INCLUDE
+  David BuildRight (COO / Owner 27%):         INCLUDE
+
+  Officer salary included in payroll above.
+
+PRIOR INSURANCE
+  Carrier:         Employers Holdings Inc.
+  Policy Number:   EHI-FL-2024-WC-88341
+  Effective:       01 Apr 2024 -- 31 Mar 2025
+  Premium:         $148,000
+  Cancellation:    Non-renewal (carrier exiting FL market)
+
+LOSS HISTORY (5 years -- loss runs attached)
+  2024: 2 claims -- $14,800 paid / $0 reserves outstanding
+  2023: 1 claim  -- $8,200 paid / $0 reserves outstanding
+  2022: 3 claims -- $22,400 paid / $0 reserves outstanding
+  2021: 1 claim  -- $4,100 paid / $0 reserves outstanding
+  2020: 0 claims -- $0
+  5yr total incurred: $49,500 (0.88 mod reflects good loss history)
+
+SAFETY PROGRAMME
+  Written Safety Programme: Yes
+  Safety Committee:         Yes (meets quarterly)
+  OSHA 300 Log:             Maintained (no recordable incidents past 2yr)
+  Drug Testing:             Pre-employment and random
+  Return-to-Work Programme: Yes (light duty available)
+
+SUBCONTRACTORS
+  Uses Subs: Yes
+  Certificates Required: Yes (COIs collected for all subs)
+  Uninsured Sub Exposure: Low (all subs carry WC)
+
+REQUESTED POLICY TERMS
+  Effective Date:  01 Apr 2025
+  Expiration:      01 Apr 2026
+  State(s):        FL (primary) / GA (secondary)
+  Limits:          Statutory (FL) / $1,000,000 each accident
+  Employer Liability:
+    Each Accident:         $1,000,000
+    Disease Policy Limit:  $1,000,000
+    Disease Each Employee: $1,000,000
+  Payment Plan:    Quarterly direct bill
+
+ATTACHMENTS
+  - ExperienceMod_NCCI_BuildRight_2025.pdf
+  - LossRuns_EHI_5yr_BuildRight.pdf
+  - OSHA300Log_BuildRight_2024.pdf
+  - SafetyProgramme_BuildRight.pdf
+  - FL_SunbizRegistration_BuildRight.pdf
+  - PayrollSummary_BuildRight_Q4_2024.pdf
+  - PriorPolicyDecPage_EHI-FL-2024-WC-88341.pdf
+
+Please confirm receipt and advise on estimated premium.
+
+Best regards,
+Sandra Okonkwo CPA
+Chief Financial Officer
+BuildRight Construction Inc.
